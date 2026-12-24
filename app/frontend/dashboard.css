@@ -1,0 +1,31 @@
+.Dashboard_Title{
+    display: flex;  
+    text-align: center;
+
+    opacity: 0.7;
+    box-sizing: 20px 30px ;
+    box-shadow: 0 2px 8px rgba(red, green, blue, 0.2);
+    
+
+    justify-content: center;
+    width: 350px;               /* for centering the title dashboard*/
+    margin: 0 auto;
+
+    border: 15px;
+    border-color: black;
+    border-radius: 15px;
+    border-style: solid;
+
+    color: rgb(103, 122, 20);
+    font: italic;
+    
+    padding: 2px 5px;
+}
+
+body{
+    background-image: url(https://c7.alamy.com/comp/DDXC2D/background-a-low-contrast-pattern-from-bulk-of-abstract-shapes-the-DDXC2D.jpg) ;
+    
+    /* find a image for background */
+    
+    display: flex;
+}
